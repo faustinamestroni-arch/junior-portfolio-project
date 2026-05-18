@@ -15,9 +15,11 @@ This repository was created as part of a junior candidate portfolio project.
 2. Created a public GitHub repository.
 3. Installed Cursor IDE.
 4. Connected Cursor with GitHub.
-5. Opened the repository setup process.
-6. Created and edited this README.md file.
-7. Committed the changes to GitHub.
+5. Opened the repository in Cursor.
+6. Installed the Claude Code extension in Cursor.
+7. Installed the Codex extension in Cursor.
+8. Created and edited this README.md file.
+9. Committed the changes to GitHub.
 
 ## Issues I Ran Into
 
